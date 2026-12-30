@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="calculator">
+        <div>
+        <input class="input">
+        </div>
+        <div class="box">
+         <button type="button"  onclick="addinput('%')" class="button">%</button>
+         <button  type="button" onclick="clearinput()"class="button">c</button>
+         <button type="button"  onclick="delinput()"class="button">DEL</button>
+         <button  type="button" onclick="addinput('/')"class="button">/</button>
+        </div>
+        <div class="box">
+            <button type="button"  onclick="addinput('1')"class="button">1</button>
+        
+            <button type="button" onclick="addinput('2')" class="button">2</button>
+            <button type="button" onclick="addinput('3')" class="button">3</button>
+            <button type="button" onclick="addinput('+')" class="button">+</button>
+        </div>
+        <div class="box">
+          <button type="button" onclick="addinput('4')" class="button">4</button>
+          <button type="button" onclick="addinput('5')" class="button">5</button>
+          <button type="button" onclick="addinput('6')" class="button">6</button>
+          <button type="button" onclick="addinput('-')" class="button">-</button>
+        </div>
+        <div class="box">
+           <button type="button" onclick="addinput('7')" class="button">7</button>
+           <button type="button" onclick="addinput('8')" class="button">8</button>
+           <button type="button"  onclick="addinput('9')"class="button">9</button>
+           <button type="button" onclick="addinput('*')" class="button">*</button>
+        </div>
+        <div class="box">
+            <button type="button" onclick="addinput('00')"class="button">00</button>
+            <button type="button" onclick="addinput('0')"class="button">0</button>
+            <button type="button" onclick="addinput('.')"class="button">.</button>
+            <button type="button" onclick="evaluatenumbers()" id="evaluate"class="button">=</button>
+        </div>
+    </form>
+    <script  src="main.js">
+
+    </script>
+</body>
+</html>
